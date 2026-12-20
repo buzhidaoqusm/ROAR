@@ -3,6 +3,14 @@
   <img src="assets/banner_anim_light.svg" width="100%" alt="ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective (ICLR 2027)">
 </picture>
 
+<div align="center">
+
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-337CA8?style=for-the-badge)](https://iclr.cc/) [![arXiv](https://img.shields.io/badge/arXiv-Coming_Soon-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](#) [![Code](https://img.shields.io/badge/Code-Official-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/buzhidaoqusm/ROAR)
+
+**🎉 ROAR has been accepted at ICLR 2027! 🎉**
+
+</div>
+
 ---
 
 ## Overview
