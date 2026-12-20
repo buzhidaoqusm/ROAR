@@ -3,8 +3,6 @@
   <img src="assets/banner_anim_light.svg" width="100%" alt="ROAR: Random-Order Autoregressive Time Series Forecasting from a Visual Perspective (ICLR 2027)">
 </picture>
 
-<div align="center">
-
 ---
 
 ## Overview
