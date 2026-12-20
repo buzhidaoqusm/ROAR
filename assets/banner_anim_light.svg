@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3F8FC"/><stop offset="1" stop-color="#E4F3EF"/></linearGradient></defs>
+<rect width="1280" height="340" rx="26" fill="url(#bg)"/>
+<text x="70" y="168" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="104" font-weight="800" letter-spacing="6" fill="#1E567A">ROAR</text>
+<text x="74" y="220" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#337CA8">Random-Order Autoregressive</text>
+<text x="74" y="256" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#337CA8">Time Series Forecasting from a Visual Perspective</text>
+<rect x="722" y="52" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="722" y="101" width="42" height="42" rx="7" fill="#1E567A"/>
+<rect x="722" y="150" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="722" y="199" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="722" y="248" width="42" height="42" rx="7" fill="#EBF5FB"/>
+<rect x="771" y="52" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="771" y="101" width="42" height="42" rx="7" fill="#1E567A"/>
+<rect x="771" y="150" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="771" y="199" width="42" height="42" rx="7" fill="#EBF5FB"/>
+<rect x="771" y="248" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="820" y="52" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="820" y="101" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="820" y="150" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="820" y="199" width="42" height="42" rx="7" fill="#EBF5FB"/>
+<rect x="820" y="248" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="869" y="52" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="869" y="101" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="869" y="150" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="869" y="199" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="869" y="248" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="918" y="52" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="918" y="101" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="918" y="150" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="918" y="199" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="918" y="248" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="967" y="52" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="967" y="101" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="967" y="150" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="967" y="199" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="967" y="248" width="42" height="42" rx="7" fill="#1E567A"/>
+<rect x="1016" y="52" width="42" height="42" rx="7" fill="#87BAD6"/>
+<rect x="1016" y="101" width="42" height="42" rx="7" fill="#EBF5FB"/>
+<rect x="1016" y="150" width="42" height="42" rx="7" fill="#C2DFEF"/>
+<rect x="1016" y="199" width="42" height="42" rx="7" fill="#478BB5"/>
+<rect x="1016" y="248" width="42" height="42" rx="7" fill="#1E567A"/>
+<rect x="1066" y="53" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1066" y="102" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1066" y="151" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1066" y="200" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1066" y="249" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1115" y="53" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1115" y="102" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1115" y="151" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1115" y="200" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1115" y="249" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1164" y="53" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1164" y="102" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1164" y="151" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1164" y="200" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="1164" y="249" width="40" height="40" rx="7" fill="none" stroke="#9BBFD6" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1061.5" y1="38" x2="1061.5" y2="301" stroke="#EE9F82" stroke-width="2.5" stroke-dasharray="6 5"/>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.0500;0.0688;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1065" y="199" width="42" height="42" rx="7" fill="#1E567A" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1086.0" y="226.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">1</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.0900;0.1087;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1114" y="248" width="42" height="42" rx="7" fill="#87BAD6" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1135.0" y="275.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">2</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.1300;0.1487;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1114" y="199" width="42" height="42" rx="7" fill="#1E567A" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1135.0" y="226.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">3</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.1700;0.1887;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1065" y="150" width="42" height="42" rx="7" fill="#87BAD6" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1086.0" y="177.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">4</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.2100;0.2288;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1114" y="52" width="42" height="42" rx="7" fill="#EBF5FB" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1135.0" y="79.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">5</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.2500;0.2687;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1163" y="199" width="42" height="42" rx="7" fill="#478BB5" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1184.0" y="226.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">6</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.2900;0.3087;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1114" y="150" width="42" height="42" rx="7" fill="#478BB5" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1135.0" y="177.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">7</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.3300;0.3488;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1065" y="101" width="42" height="42" rx="7" fill="#EBF5FB" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1086.0" y="128.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">8</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.3700;0.3887;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1065" y="248" width="42" height="42" rx="7" fill="#478BB5" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1086.0" y="275.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">9</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.4100;0.4287;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1065" y="52" width="42" height="42" rx="7" fill="#C2DFEF" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1086.0" y="79.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">10</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.4500;0.4688;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1163" y="248" width="42" height="42" rx="7" fill="#C2DFEF" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1184.0" y="275.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">11</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.4900;0.5088;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1163" y="101" width="42" height="42" rx="7" fill="#87BAD6" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1184.0" y="128.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">12</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.5300;0.5487;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1114" y="101" width="42" height="42" rx="7" fill="#C2DFEF" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1135.0" y="128.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">13</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.5700;0.5888;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1163" y="52" width="42" height="42" rx="7" fill="#EBF5FB" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1184.0" y="79.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1E567A">14</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="8.0s" repeatCount="indefinite" keyTimes="0;0.6100;0.6288;0.9125;1" values="0;0;1;1;0"/>
+<rect x="1163" y="150" width="42" height="42" rx="7" fill="#478BB5" stroke="#EE9F82" stroke-width="2.5"/>
+<text x="1184.0" y="177.0" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">15</text></g>
+<text x="893.5" y="318" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#5D7A8C">history tokens (folded by period)</text>
+<text x="1134.5" y="318" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" fill="#5D7A8C">future, random order</text>
+</svg>
