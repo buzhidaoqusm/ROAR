@@ -5,7 +5,7 @@
 
 <div align="center">
 
-[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-337CA8?style=for-the-badge)](https://iclr.cc/) [![arXiv](https://img.shields.io/badge/arXiv-Coming_Soon-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](#) [![Code](https://img.shields.io/badge/Code-Official-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/buzhidaoqusm/ROAR)
+[![ICLR 2027](https://img.shields.io/badge/ICLR-2027-337CA8?style=for-the-badge)](https://iclr.cc/) [![arXiv](https://img.shields.io/badge/arXiv-2612.33311-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2612.33311) [![Code](https://img.shields.io/badge/Code-Official-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/buzhidaoqusm/ROAR)
 
 **🎉 ROAR has been accepted at ICLR 2027! 🎉**
 
